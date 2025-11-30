@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gimnasio Kai</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Gimnasio Kai</h1>
+        </header>
+
+        <main>
+            <section id="form-section">
+                <h2>Registrar Cliente</h2>
+                <form id="clienteForm">
+                    <input type="text" id="nombre" placeholder="Nombre"required>
+                    <input type="text" id="edad" placeholder="Edad" required>
+                    <input type="text" id="membresia" placeholder="Tipo de membresia" required>
+                    <button type="submit">Guardar</button>
+                </form>
+            </section>
+
+            <input
+                type="text"
+                id="buscador"
+                placeholder="Buscar cliente por nombre..."
+                style="padding:10px; width:100%; margin-bottom:15px; border-radius:5px;"
+            >
+            
+            <section id="lista-section">
+                <h2>Clientes Registrados</h2>
+                <ul id="listaClientes" class="lista-clientes"></ul>
+            </section>
+
+            <section id="servicios">
+                <h2>Servicios del Gimnasio</h2>
+                <div class="cards">
+                    <div class="card">Pesas</div>
+                    <div class="card">Cardio</div>
+                    <div class="card">Crossfit</div>
+                </div>
+            </section>
+        </main>
+        <script src="app.js"></script>
+    </body>
+</html>
